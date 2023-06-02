@@ -65,9 +65,7 @@ Name, Value
 
 # Setting Up Github
 1. Go to desktop.github.com to install
-UserName = Leibrandt Scientist
-password = NVc3nt3r
-2. Configure Git using the username and password above, and use the email thorium.throwaway@gmail.com
+2. Configure Git using the username and password given
 3. Go to Users\ComputerName and create a new folder called code
 3. Clone a repository from the throwaway account
 4. > Repository titled "thorium" when logging into the GitHub online 
