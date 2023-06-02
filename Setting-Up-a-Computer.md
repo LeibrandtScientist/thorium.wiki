@@ -22,12 +22,12 @@ User can now enter terminal and now type in %code3% to access the virtual enviro
 3. Make new environment variables with names and values as shown in the table below. 
 
 Name, Value 
-LABRADNODE, ComputerName
-LABRADPASSWORD, lab
-LABRADHOST, localhost
-LABRAD_TLS, off
-LABRAD_TLS_PORT, 7643
-LABRAD_TLS_REQUIRED, off
+* LABRADNODE, ComputerName
+* LABRADPASSWORD, lab
+* LABRADHOST, localhost
+* LABRAD_TLS, off
+* LABRAD_TLS_PORT, 7643
+* LABRAD_TLS_REQUIRED, off
 
 ## Install Java
 1. Install java on java.com/en/download/ and don't change the destination of the download
@@ -44,6 +44,7 @@ LABRAD_TLS_REQUIRED, off
 2. Search in file -> preferences -> settings "venv"
 3. Put a path to a venv folder 
 3. Click on the bottom right and select code 3
+4. Open up the explorer in the complier and choose the current file so that the modules are imported correctly
 
 ***
 # How to run LABRAD
